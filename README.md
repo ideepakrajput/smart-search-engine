@@ -1,7 +1,5 @@
 # 🔎 AI-Powered Search Engine – Project Plan
 
-![Search Engine Banner](https://user-images.githubusercontent.com/your-image-path/banner.jpg)
-
 ---
 
 ## 🧠 What Are We Building?
